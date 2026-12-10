@@ -104,7 +104,7 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## Contact
 
-Your Name - [@karandumbre](https://x.com/karandumbre) - karandumbre1@gmail.com
+Your Name - [@karandumbre](https://x.com/karandumbre) - karan.dumbre968@gmail.com
 
 Project Link: [Todo app](https://github.com/Karandumbre/to-do-app)
 
